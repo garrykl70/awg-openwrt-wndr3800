@@ -16,7 +16,7 @@ jobs:
             pkgarch: mips_24kc
             target: ath79
             subtarget: generic
-            vermagic: "7f15b2e770f44b07009c08f8e8971baf-r1"
+            vermagic: "7f15b2e770f44b07009c08f8e8971baf"
     steps:
       - uses: actions/checkout@v4
         with:
